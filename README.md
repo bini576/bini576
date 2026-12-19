@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/biniyam-ademasu)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bini576)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:admasubiniyam96@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=safari&logoColor=white)](https://bini576.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=safari&logoColor=white)]([https://bini576.github.io](https://biniyam-portfolio-tgmc.vercel.app/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=bini576&label=Profile%20Views&color=00d4ff&style=flat-square)
 
