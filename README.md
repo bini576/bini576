@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=165&section=header&text=Biniyam%20Ademasu%20Afework&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Cyber%20Security%20Graduate%20(GPA%203.43/4.00)%20%7C%20Full-Stack%20%26%20Security%20Engineer&descAlignY=62&descSize=16" width="100%" alt="Biniyam Ademasu Afework banner"/>
+# Biniyam Ademasu Afework
+**Cyber Security Graduate (`GPA 3.43 / 4.00`) · Full-Stack, Backend & Cybersecurity Engineer**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-biniyam--portfolio--tgmc.vercel.app-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://biniyam-portfolio-tgmc.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Biniyam%20Ademasu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/biniyam-ademasu)
