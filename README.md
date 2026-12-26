@@ -46,7 +46,7 @@ me = BiniyamAdemasu()
 
 ## 🚀 Currently Working On
 
-- 🔥 [**Next-Gen Crowdsourced Penetration Testing Platform (AntCrowd)**](https://github.com/bini576/antcrowd101) ([Live Demo](https://bini576.github.io/antcrowd101/demo/)) — A modular platform connecting organizations with trusted security researchers (8 core services: VDP, PTaaS, Bug Bounty, AI Red Teaming, and more)
+- 🔥 [**Next-Gen Crowdsourced Penetration Testing Platform (AntCrowd)**](https://github.com/bini576/antcrowd101) ([Live Web App](https://antcrowd.vercel.app) • [Mobile Companion](https://github.com/bini576/AntCrowdResearcher)) — A modular polyglot platform connecting organizations with trusted security researchers (VDP, PTaaS, Bug Bounty, AI Red Teaming, Code Review, Training, Security Trust & GRC) deployed on Vercel, Render, Neon Postgres, Backblaze B2, and Brevo SMTP
 - 🤖 Improving my **AI-Based Intrusion Detection System** with advanced ML models
 - 🌐 Building my **personal portfolio website**
 
@@ -86,7 +86,8 @@ me = BiniyamAdemasu()
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🔥 [**Crowdsourced Pen Testing Platform**](https://github.com/bini576) | Graduation project — Modular security platform with VDP, PTaaS, Bug Bounty & AI Red Teaming | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2CA5E0?style=flat&logo=docker&logoColor=white) |
+| 🔥 [**AntCrowd Security Platform**](https://github.com/bini576/antcrowd101) ([Live](https://antcrowd.vercel.app)) | Full-stack crowdsourced pentesting, VDP, Bug Bounty, AI Red Teaming, Code Review & GRC platform (12 microservices) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) |
+| 📱 [**AntCrowd Researcher Mobile**](https://github.com/bini576/AntCrowdResearcher) | Expo React Native mobile companion for security researchers connected to the live AntCrowd API gateway | ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) |
 | 🤖 [**AI-Based IDS**](https://github.com/bini576/AI-based-intrusion-detection-System) | ML model classifying network traffic as normal or malicious | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
 | 🌐 [**Secure Campus Network**](https://github.com/bini576/Secure-compuse-network-design) | Enterprise network design for Jinka PTC using Cisco Packet Tracer | ![Cisco](https://img.shields.io/badge/-Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white) |
 | 🎣 [**Phishing Awareness Demo**](https://github.com/bini576/phishing-awaireness-project) | Educational demo of phishing techniques to raise security awareness | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
