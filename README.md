@@ -1,7 +1,7 @@
 <div align="center">
 
 # Biniyam Ademasu Afework
-**Cyber Security Graduate (`GPA 3.43 / 4.00`) · Full-Stack, Backend & Cybersecurity Engineer**
+**Cyber Security Graduate  · Full-Stack, Backend & Cybersecurity Engineer**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-biniyam--portfolio--tgmc.vercel.app-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://biniyam-portfolio-tgmc.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Biniyam%20Ademasu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/biniyam-ademasu)
