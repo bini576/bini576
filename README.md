@@ -13,13 +13,13 @@
 
 ## Introduction & About Me
 
-Hi, I'm **Biniyam Ademasu Afework** — a **B.Sc. Cyber Security** graduate from **Bahir Dar University** (`GPA 3.43 / 4.00`), based in Ethiopia and open to **international remote** opportunities across **Full-Stack Development, Backend Engineering, Cybersecurity Engineering, and Security Analysis**.
+Hi, I'm **Biniyam Ademasu Afework** — a **B.Sc. Cyber Security** graduate from **Bahir Dar University** , based in Ethiopia and open to **international remote** opportunities across **Full-Stack Development, Backend Engineering, Cybersecurity Engineering, and Security Analysis**.
 
 ```python
 class BiniyamAdemasu:
     def __init__(self):
         self.name      = "Biniyam Ademasu Afework"
-        self.degree    = "B.Sc. Cyber Security — Bahir Dar University (GPA 3.43 / 4.00)"
+        self.degree    = "B.Sc. Cyber Security — Bahir Dar University"
         self.roles     = ["Full-Stack Developer", "Backend Engineer", "Cybersecurity Engineer"]
         self.location  = "Ethiopia (Open to International Remote)"
         self.languages = ["Amharic (Native)", "English (Fluent)"]
